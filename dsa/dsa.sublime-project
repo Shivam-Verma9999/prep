@@ -1,0 +1,21 @@
+{
+    "folders": [
+        {
+            "path": "."
+        }
+    ],
+    "settings": {},
+    "debugger_configurations": [
+        {
+            "type": "gdb",
+            "request": "launch",
+            "name": "Debug C++",
+            "program": "${file_path}/${file_base_name}",
+            "cwd": "${file_path}",
+            "stopOnEntry": true,
+            "pre_debug_actions": [
+                "build"
+            ]
+        }
+    ]
+}
